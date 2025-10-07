@@ -1,7 +1,7 @@
-IMAGE PROCESSOR
+IMAGE PROCESSOR USING AWS
 
 
-Project Overview
+Task Overview
 ----------------
 An AWS Lambda-based solution to automatically resize and compress images uploaded to S3 while logging metadata to DynamoDB and CloudWatch. 
 This task is designed for scalable applications that require automated image handling with monitoring and logging.
